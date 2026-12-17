@@ -1,9 +1,0 @@
-name = "katelyatv"
-compatibility_date = "2024-09-23"
-compatibility_flags = ["nodejs_compat"]
-pages_build_output_dir = ".vercel/output/static"
-
-[[d1_databases]]
-binding = "DB"
-database_name = "katelya-tv"
-database_id = "7bdedba5-0b74-47ea-9c69-44b69d792651"
